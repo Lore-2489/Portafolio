@@ -1,0 +1,180 @@
+html_content = """<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portafolio - Lorena Palacio Aguirre</title>
+    <style>
+        body {
+            font-family: "Baskerville Old Face", Baskerville, serif;
+            background-color: #add8e6; /* Azul claro */
+            color: #333;
+            margin: 0;
+            padding: 0;
+            line-height: 1.6;
+        }
+        .container {
+            width: 80%;
+            max-width: 900px;
+            margin: 40px auto;
+            padding: 30px;
+            background-color: #ffffff;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+            border-radius: 12px;
+        }
+        header {
+            text-align: center;
+            border-bottom: 2px solid #add8e6;
+            padding-bottom: 30px;
+            margin-bottom: 30px;
+        }
+        .profile-img {
+            width: 180px;
+            height: 180px;
+            object-fit: cover;
+            border-radius: 50%;
+            border: 4px solid #add8e6;
+            margin-bottom: 15px;
+        }
+        h1 {
+            margin-bottom: 5px;
+            color: #003366;
+            font-size: 2.5em;
+        }
+        .contact-info {
+            font-size: 1.2em;
+            color: #555;
+            margin-bottom: 15px;
+        }
+        .social-links {
+            margin-bottom: 20px;
+        }
+        .social-links a {
+            margin: 0 10px;
+            text-decoration: none;
+            color: #0056b3;
+            font-weight: bold;
+            font-size: 1.1em;
+        }
+        .social-links a:hover {
+            text-decoration: underline;
+        }
+        section {
+            margin-bottom: 30px;
+        }
+        h2 {
+            border-bottom: 2px solid #add8e6;
+            padding-bottom: 8px;
+            color: #004080;
+            margin-bottom: 15px;
+        }
+        .btn {
+            display: inline-block;
+            padding: 12px 25px;
+            background-color: #004080;
+            color: #fff;
+            text-decoration: none;
+            border-radius: 25px;
+            margin-top: 15px;
+            font-weight: bold;
+            transition: background-color 0.3s;
+        }
+        .btn:hover {
+            background-color: #002244;
+        }
+        ul {
+            list-style-type: none;
+            padding-left: 0;
+        }
+        li {
+            margin-bottom: 15px;
+            background: #f9f9f9;
+            padding: 15px;
+            border-left: 4px solid #004080;
+            border-radius: 4px;
+        }
+        li strong {
+            color: #003366;
+            font-size: 1.1em;
+        }
+        .perfil-text p {
+            text-align: justify;
+            margin-bottom: 10px;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <img src="Foto Hoja De Vida.jpg" alt="Foto de Lorena Palacio Aguirre" class="profile-img">
+            <h1>Lorena Palacio Aguirre</h1>
+            <p class="contact-info">Celular: 3226143340</p>
+            <div class="social-links">
+                <a href="https://instagram.com/lorenap24" target="_blank">Instagram: @lorenap24</a> |
+                <a href="https://x.com/lorenap24" target="_blank">X: @lorenap24</a> |
+                <a href="https://facebook.com/lorenapalacioa" target="_blank">Facebook: lorenapalacioa</a>
+            </div>
+            <a href="Hojadevida-LorenaPalacioAguirre Actualizada.pdf" class="btn" download="Hojadevida-LorenaPalacioAguirre.pdf">Descargar Hoja de Vida (PDF)</a>
+        </header>
+
+        <section id="acerca-de-mi" class="perfil-text">
+            <h2>Acerca de mí</h2>
+            <p>Capacitado para dar apoyo en la gestión del área contable, financiera y tributaria de la empresa; analizando y elaborando registros, preparando estados financieros y declaraciones tributarias, y apoyando el control del proceso del área contable, soportando su accionar con el uso de herramientas informáticas y contables.</p>
+            <p>Estudiante retirada temporalmente de la carrera de Administración Tecnológica con enfoque en herramientas administrativas y soporte en las actividades de gestión de proyectos y control de archivos, poseo habilidades matemáticas, de planeación y administración.</p>
+            <p>Persona íntegra, con enfoque en logro de metas dando lugar a la obtención de objetivos tanto profesional como personal.</p>
+        </section>
+
+        <section id="experiencia">
+            <h2>Experiencia</h2>
+            <ul>
+                <li>
+                    <strong>MAXIROCAS | AUXILIAR ADMINISTRATIVO</strong><br>
+                    <em>4 DE SEPTIEMBRE DE 2023 - 3 DE ABRIL DE 2024</em><br>
+                    Auxiliar administrativo en el área de producción como apoyo para el control de documentación y cobro de los proyectos de instalación para el modelo de negocio asignado. En ocasiones se realizó apoyo en el área de ventas.
+                </li>
+                <li>
+                    <strong>KONECTA | REPRESENTANTE DE SERVICIOS</strong><br>
+                    <em>9 DE NOVIEMBRE DE 2016 - 21 DE AGOSTO DE 2018</em><br>
+                    Atención al cliente para la línea de VIVAAIR en las áreas de reembolsos y ventas.
+                </li>
+                <li>
+                    <strong>CHAMELA S.A. | APRENDIZ AREA DE CONTABILIDAD</strong><br>
+                    <em>4 DE NOVIEMBRE DE 2014 - 3 DE MAYO DEL 2015</em><br>
+                    Apoyo en el área de inventario y ventas, en el registro de ventas y control de inventario de los diferentes puntos de venta de la empresa.
+                </li>
+            </ul>
+        </section>
+
+        <section id="formacion">
+            <h2>Formación</h2>
+            <ul>
+                <li><strong>Estudiante administración tecnológica</strong> | Inicio: 2015 - Retirada: 2023; Reingreso: 2025-2 | Instituto Tecnológico Metropolitano "ITM"</li>
+                <li><strong>Técnico laboral en contabilidad</strong> | Año: 2013-2015 | Centro De Sistemas De Antioquia "Censa"</li>
+                <li><strong>Estudiante ingeniería industrial</strong> | Inicio: 2007 - Retirada: 2012 | Universidad Nacional de Colombia Sede Minas</li>
+            </ul>
+        </section>
+
+        <section id="certificaciones">
+            <h2>Certificaciones</h2>
+            <ul>
+                <li><strong>Diplomado Compras E Inventarios</strong> | Politécnico Mayor | Año: 2024 | Duración: 120 Horas</li>
+                <li><strong>Curso Especialización En POWER BI Para La Gestión De Datos</strong> | Club De Auditores Hispanos | Año: 2023 | Duración: 60 Horas</li>
+                <li><strong>Curso De Tablas Dinámicas Microsoft Excel</strong> | Cámara De Comercio Y Capacitación Internacional | Año: 2022 | Duración: 3 Horas</li>
+                <li><strong>Seminario Gerencia De Operaciones Y Logística</strong> | Escuela Empresarial Del Perú | Año: 2022 | Duración: 24 horas</li>
+                <li><strong>Curso Redacción En Contextos Empresariales Y Organizacionales</strong> | Institución Universitaria Colegio Mayor De Antioquia | Año: 2020 | Duración: 20 Horas</li>
+                <li><strong>Curso Ingles</strong> | Universal Lenguaje Academy | Año: 2008 | Duración: 8 Meses</li>
+            </ul>
+        </section>
+
+        <section id="proyectos">
+            <h2>Proyectos</h2>
+            <p>No se tiene.</p>
+        </section>
+    </div>
+</body>
+</html>"""
+
+with open("portafolio_lorena.html", "w", encoding="utf-8") as f:
+    f.write(html_content)
+
+print("Archivo HTML generado exitosamente.")
